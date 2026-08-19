@@ -1,0 +1,13 @@
+                             Top cities with the highest property rent price from 2015-2016
+
+
+         City       Metro      County  State           average
+-------------  ----------  ----------  -----  ----------------
+JupiterIsland  Miami       Martin      FL     21270.8333333333
+LosAngeles     LosAngeles  LosAngeles  CA      2598.5833333333
+NewYork        NewYork     Queens      NY      2298.1666666667
+Chicago        Chicago     Cook        IL              1681.25
+Houston        Houston     Harris      TX      1438.9166666667
+
+... 1 more observations (showing 5 of 6)
+

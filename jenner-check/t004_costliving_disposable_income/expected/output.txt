@@ -1,0 +1,25 @@
+                                   Disposable income summary by US vs. non-US cities
+
+                                                  The MEANS Procedure
+
+ Variable                      Minimum   Lower Quartile           Median   Upper Quartile          Maximum
+ ---------------------------------------------------------------------------------------------------------
+ Avg_Disposable_Income     285.7600000      476.4350000     1929.4700000     2720.8900000     3917.7200000
+ ---------------------------------------------------------------------------------------------------------
+
+                                   Disposable income summary by US vs. non-US cities
+
+                                                   The FREQ Procedure
+
+Table of Country by Avg_Disposable_Income
+
+Frequency
+
+Country          |Q1 Avg_Disposable_Income  |Q2 Avg_Disposable_Income  |Q3 Avg_Disposable_Income  |Q4 Avg_Disposable_Income  |                     Total
+-----------------+--------------------------+--------------------------+--------------------------+--------------------------+--------------------------
+Not United State |                        2 |                        1 |                        1 |                        2 |                         6
+-----------------+--------------------------+--------------------------+--------------------------+--------------------------+--------------------------
+United State     |                        0 |                        0 |                        0 |                        2 |                         2
+-----------------+--------------------------+--------------------------+--------------------------+--------------------------+--------------------------
+Total            |                        2 |                        1 |                        1 |                        4 |                         8
+

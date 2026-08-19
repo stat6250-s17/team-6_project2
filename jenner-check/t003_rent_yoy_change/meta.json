@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_rent_yoy_change",
+  "source_file": "STAT6250-02_s17-team-6_project2_data_preparation.sas + STAT6250-02_s17-team-6_project2_data_analysis_by_CY.sas (also STAT6250-02_s17-team-6_project2_data_analysis_by_YZ.sas)",
+  "source_blob_sha": "51e169fe0887a98a972bdd036f8ec49b7947549c / 6b7f00a6063b99c0473d27a6674ff20c7be8618f",
+  "source_commit": "7dbb9c0be483811a0be6f929c0afff8a3c71532d",
+  "notes": "Adapted the avg2015/avg2016/diffavg year-over-year rent computation from data_preparation.sas plus both increase-sorted and decrease-sorted PROC PRINT blocks from analysis_by_CY's third research question. Same inline-DATALINES substitution as t001/t002 for the two wire-fetched xls sources, values sampled from the repo's real data files."
+}

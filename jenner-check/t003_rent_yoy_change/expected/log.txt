@@ -1,0 +1,54 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA rentprice2015_raw
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote rentprice2015_raw (6 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rentprice2016_raw
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote rentprice2016_raw (6 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rentprice_combined
+
+
+NOTE: Read 6 rows from rentprice2015_raw.
+NOTE: Read 6 rows from rentprice2016_raw.
+NOTE: Wrote rentprice_combined (6 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rentprice_incr_2015_2016
+
+
+NOTE: Read 6 rows from rentprice_combined.
+NOTE: Wrote rentprice_incr_2015_2016 (6 rows, 33 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=rentprice_incr_2015_2016
+
+NOTE: Read 6 rows from rentprice_incr_2015_2016.
+NOTE: Wrote rentprice_incr_2015_2016_sort (6 rows, 33 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=rentprice_incr_2015_2016
+
+NOTE: Read 6 rows from rentprice_incr_2015_2016.
+NOTE: Wrote rentprice_decr_2015_2016_sort (6 rows, 33 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Cities with the largest increase in rent prices from 2015 to 2016.
+NOTE: PROC PRINT data=rentprice_incr_2015_2016_sort
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: Option TITLE changed to Cities with largest decrease in average rent from 2015 to 2016.
+NOTE: PROC PRINT data=rentprice_decr_2015_2016_sort
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

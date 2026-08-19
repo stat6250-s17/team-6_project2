@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_rent_fluctuation",
+  "source_file": "STAT6250-02_s17-team-6_project2_data_preparation.sas + STAT6250-02_s17-team-6_project2_data_analysis_by_CY.sas",
+  "source_blob_sha": "51e169fe0887a98a972bdd036f8ec49b7947549c / 6b7f00a6063b99c0473d27a6674ff20c7be8618f",
+  "source_commit": "7dbb9c0be483811a0be6f929c0afff8a3c71532d",
+  "notes": "Adapted the max(of ...)/min(of ...)/diff rent-fluctuation logic from data_preparation.sas plus the corresponding PROC PRINT from analysis_by_CY's second research question. Preserves the author's own missing-run-before-proc-sort quirk (implicit DATA step end). Same inline-DATALINES substitution for the two xls sources as t001, values sampled from the repo's real data/rentprice2015.xls and data/rentprice2016.xls."
+}

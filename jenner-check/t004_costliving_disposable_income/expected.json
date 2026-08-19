@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:25:00Z",
+  "_captured_run_id": "r_94e640439b524ceb9ce116bbe0d08ca1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset disposable_income_summary has 5 observations and 4 variables.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_costliving_disposable_income",
+  "source_file": "STAT6250-02_s17-team-6_project2_data_preparation.sas + STAT6250-02_s17-team-6_project2_data_analysis_by_YY.sas",
+  "source_blob_sha": "51e169fe0887a98a972bdd036f8ec49b7947549c / dd4974ade7d7033fa96b6d4cc38d2e37030922dd",
+  "source_commit": "7dbb9c0be483811a0be6f929c0afff8a3c71532d",
+  "notes": "Adapted the $country_bins / Avg_Disposable_Income_bins PROC FORMAT definitions, the costliving_combined vertical stack, and disposable_income_analysis dataset from data_preparation.sas, plus the PROC MEANS five-number-summary and PROC FREQ country-by-income-bin crosstab from analysis_by_YY's second research question. costlivingAM.xls/costlivingNZ.xls (normally PROC HTTP + PROC IMPORT dbms=xls) replaced with 8 inline rows spanning all four disposable-income quartile bins, values sampled from the repo's real data/costlivingAM.xls and data/costlivingNZ.xls (public Movehub city-cost-of-living aggregates, no personal identifiers). Used the & list-input modifier (with double-blank field separators) for 'United States' so the format's literal match fires correctly."
+}

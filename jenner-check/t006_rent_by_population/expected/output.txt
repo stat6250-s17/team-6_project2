@@ -1,0 +1,13 @@
+                                Average rent price for cities ordered by population rank
+
+
+        City         Metro        County  State  Population_Rank          average
+------------  ------------  ------------  -----  ---------------  ---------------
+NewYork       NewYork       Queens        NY                   1  2298.1666666667
+LosAngeles    LosAngeles    LosAngeles    CA                   2  2598.5833333333
+Chicago       Chicago       Cook          IL                   3          1681.25
+Houston       Houston       Harris        TX                   4  1438.9166666667
+Philadelphia  Philadelphia  Philadelphia  PA                   5  1194.9583333333
+
+... 1 more observations (showing 5 of 6)
+
