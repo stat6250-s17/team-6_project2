@@ -1,0 +1,13 @@
+                               Cities with the largest rent fluctuation between 2015-2016
+
+
+         City       Metro      County  State  maxmonth  minmonth  diff
+-------------  ----------  ----------  -----  --------  --------  ----
+JupiterIsland  Miami       Martin      FL        22800     19800  3000
+LosAngeles     LosAngeles  LosAngeles  CA         2748      2445   303
+NewYork        NewYork     Queens      NY         2345      2216   129
+Houston        Houston     Harris      TX         1488      1377   111
+Chicago        Chicago     Cook        IL         1710      1649    61
+
+... 1 more observations (showing 5 of 6)
+

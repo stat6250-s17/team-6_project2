@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $country_bins defined (2 ranges).
+NOTE: FORMAT Avg_Disposable_Income_bins defined (4 ranges).
+NOTE: DATA costlivingAM_raw
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote costlivingAM_raw (4 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA costlivingNZ_raw
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote costlivingNZ_raw (4 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA costliving_combined
+
+
+NOTE: Read 4 rows from costlivingAM_raw.
+NOTE: Read 4 rows from costlivingNZ_raw.
+NOTE: Wrote costliving_combined (8 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA disposable_income_analysis
+
+
+NOTE: Read 8 rows from costliving_combined.
+NOTE: Wrote disposable_income_analysis (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Disposable income summary by US vs. non-US cities.
+NOTE: PROC MEANS
+NOTE: Output dataset disposable_income_summary has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

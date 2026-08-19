@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:15:00Z",
+  "_captured_run_id": "r_9b9a58be26754fbb8490553c4ce0443d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rentprice_combined (6 rows, 30 columns).",
+    "NOTE: PROC PRINT data=rentprice_incr_2015_2016_sort",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

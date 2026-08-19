@@ -1,0 +1,35 @@
+                                              Highest average rent by city
+
+
+    City    Avg_Rent
+--------  ----------
+New York     3268.84
+Geneva       2607.95
+HongKong     2299.62
+Chicago      1634.42
+          1612.45875
+
+... 4 more observations (showing 5 of 9)
+
+                                               Lowest crime rate by city
+
+
+    City  Crime_Rating
+--------  ------------
+Malaga           13.56
+Marbella         15.62
+Tokyo            20.53
+Aachen           21.75
+              32.58625
+
+... 4 more observations (showing 5 of 9)
+
+                                               Lowest crime rate by city
+
+                                                  The MEANS Procedure
+
+ Variable            N           Mean        Std Dev        Minimum        Maximum
+ ---------------------------------------------------------------------------------
+ Crime_Rating        9     32.5862500     16.1453600     13.5600000     54.5200000
+ ---------------------------------------------------------------------------------
+

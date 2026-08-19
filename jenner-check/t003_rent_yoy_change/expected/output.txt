@@ -1,0 +1,26 @@
+                           Cities with the largest increase in rent prices from 2015 to 2016
+
+
+         City       Metro      County  State           avg2015           avg2016        diffavg
+-------------  ----------  ----------  -----  ----------------  ----------------  -------------
+JupiterIsland  Miami       Martin      FL     20808.3333333333  21733.3333333333            925
+LosAngeles     LosAngeles  LosAngeles  CA      2516.0833333333   2681.0833333333            165
+NewYork        NewYork     Queens      NY      2264.9166666667   2331.4166666667           66.5
+Houston        Houston     Harris      TX      1409.6666666667   1468.1666666667           58.5
+Chicago        Chicago     Cook        IL      1664.0833333333   1698.4166666667  34.3333333333
+
+... 1 more observations (showing 5 of 6)
+
+                             Cities with largest decrease in average rent from 2015 to 2016
+
+
+        City         Metro        County  State          avg2015          avg2016        diffavg
+------------  ------------  ------------  -----  ---------------  ---------------  -------------
+Philadelphia  Philadelphia  Philadelphia  PA              1180.5  1209.4166666667  28.9166666667
+Chicago       Chicago       Cook          IL     1664.0833333333  1698.4166666667  34.3333333333
+Houston       Houston       Harris        TX     1409.6666666667  1468.1666666667           58.5
+NewYork       NewYork       Queens        NY     2264.9166666667  2331.4166666667           66.5
+LosAngeles    LosAngeles    LosAngeles    CA     2516.0833333333  2681.0833333333            165
+
+... 1 more observations (showing 5 of 6)
+
