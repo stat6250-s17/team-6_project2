@@ -1,11 +1,11 @@
-* Adapted from the "do US cities have higher disposable income" research
+* Adapted from the do US cities have higher disposable income research
   question in STAT6250-02_s17-team-6_project2_data_analysis_by_YY.sas and the
   PROC FORMAT / costliving_combined / disposable_income_analysis logic in
   STAT6250-02_s17-team-6_project2_data_preparation.sas. The two costliving
   sources (normally pulled over the wire with PROC HTTP + PROC IMPORT
   dbms=xls from costlivingAM.xls / costlivingNZ.xls) are supplied here as a
   small inline sample spanning all four disposable-income bins, values
-  sampled from the repo's own data/costlivingAM.xls and data/costlivingNZ.xls;
+  sampled from the repos own data/costlivingAM.xls and data/costlivingNZ.xls;
 
 proc format;
     value $country_bins

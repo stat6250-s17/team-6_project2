@@ -3,7 +3,7 @@
   lowest-crime-rate research questions in
   STAT6250-02_s17-team-6_project2_data_analysis_by_YY.sas. costlivingAM.xls
   and costlivingNZ.xls (normally PROC HTTP + PROC IMPORT dbms=xls) are
-  supplied as a small inline sample, values sampled from the repo's own
+  supplied as a small inline sample, values sampled from the repos own
   data/costlivingAM.xls and data/costlivingNZ.xls;
 
 data costlivingAM_raw;

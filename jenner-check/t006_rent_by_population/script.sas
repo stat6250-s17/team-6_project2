@@ -1,11 +1,11 @@
-* Adapted from the "average rent for top cities by population" research
+* Adapted from the average rent for top cities by population research
   question in STAT6250-02_s17-team-6_project2_data_analysis_by_CY.sas
   (rentprice_sort2, also used in ..._by_YZ.sas) and the corresponding
   ascending-sort-by-Population_Rank step in
   STAT6250-02_s17-team-6_project2_data_preparation.sas - the one sort in this
   project that orders by an external key rather than a computed statistic.
   rentprice2015.xls / rentprice2016.xls are supplied as a small inline sample
-  as in the other bundles in this PR, values sampled from the repo's own
+  as in the other bundles in this PR, values sampled from the repos own
   data/rentprice2015.xls and data/rentprice2016.xls;
 
 data rentprice2015_raw;

@@ -4,7 +4,7 @@
   substitution as the other bundles in this PR: rentprice2015.xls /
   rentprice2016.xls (normally pulled over the wire with PROC HTTP + PROC
   IMPORT) are supplied as a small inline sample with the real column layout
-  and values sampled from the repo's own xls files;
+  and values sampled from the repos own xls files;
 
 data rentprice2015_raw;
     input City_Code City $ Metro $ County $ State $ Population_Rank

@@ -3,7 +3,7 @@
   ..._by_YZ.sas) and the avg2015/avg2016/diffavg logic in
   STAT6250-02_s17-team-6_project2_data_preparation.sas. Same inline-DATALINES
   substitution for the wire-fetched xls sources as the other bundles in this
-  PR, values sampled from the repo's own data/rentprice2015.xls and
+  PR, values sampled from the repos own data/rentprice2015.xls and
   data/rentprice2016.xls;
 
 data rentprice2015_raw;
